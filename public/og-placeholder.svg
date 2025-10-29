@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#198754"/>
+      <stop offset="1" stop-color="#0F5132"/>
+    </linearGradient>
+    <pattern id="p" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="none" stroke="#D1E7DD" stroke-width="4" opacity="0.2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="url(#p)"/>
+  <g fill="#F0FFF4">
+    <text x="50%" y="40%" font-family="Times New Roman, Times, serif" font-size="96" font-weight="700" text-anchor="middle">Nellie's Cleaning Co.</text>
+    <text x="50%" y="54%" font-family="Times New Roman, Times, serif" font-size="48" text-anchor="middle">Sparkling Spaces, Happy Faces</text>
+    <text x="50%" y="72%" font-family="Times New Roman, Times, serif" font-size="36" text-anchor="middle">Eco-friendly residential &amp; commercial cleaning</text>
+  </g>
+</svg>
